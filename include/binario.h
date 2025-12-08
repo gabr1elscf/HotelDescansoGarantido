@@ -1,6 +1,7 @@
 #pragma once
 #include "validacoes.h"
 #include <fstream>
+#include <limits>
 #include <type_traits>
 
 namespace hotel::binario {
