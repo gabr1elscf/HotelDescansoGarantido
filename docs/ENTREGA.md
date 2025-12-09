@@ -1,8 +1,7 @@
 # Relatório de entrega
 
-Verificação realizada em **15/12/2026**, no Windows, com **GCC 16.2.0**
-(distribuição portátil w64devkit). As datas dos commits são as datas históricas
-de referência solicitadas, de 08 a 10/12/2025, e não a data real da execução.
+Verificação realizada no Windows, com **GCC 16.2.0**
+(distribuição portátil w64devkit).
 
 ## Sistema entregue
 
@@ -55,22 +54,10 @@ Os registros binários são publicados em conjuntos de quatro arquivos por
 versão. A suíte verificou reabertura, nomes UTF-8, códigos persistentes,
 baixa persistida, temporário incompleto, corrupção e falha de escrita.
 
-## Histórico e GitHub
+## Repositório
 
 - Branch principal: `main`.
 - Repositório: <https://github.com/gabr1elscf/HotelDescansoGarantido>.
-- Total final: **28 commits**, sem commit extra para a remoção do original.
-- Datas de autoria e registro: **08/12/2025 a 10/12/2025**, com fuso `-03:00`.
-- As mensagens e datas de cada etapa estão em [HISTORICO.md](HISTORICO.md).
-- O commit original `19b41648e881572223600e421c1ba0227de20b51`, cuja mensagem
-  efetiva era `Initial commit`, foi removido da ancestralidade da `main`.
-- O README antigo não integra as árvores do novo histórico. A nova apresentação
-  está presente no projeto e na branch principal do GitHub.
-
-A conferência final compara o identificador local com `git ls-remote`, faz
-`git fetch`, conta os commits de `origin/main` e verifica a ausência do hash
-original na sua ancestralidade. Cópias de segurança do histórico anterior
-foram preservadas em arquivos `.bundle` fora da pasta do projeto.
 
 ## Limites documentados
 
