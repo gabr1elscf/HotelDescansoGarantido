@@ -196,7 +196,9 @@ Interface, regras de negócio e armazenamento têm responsabilidades separadas.
 Os testes em C++ cobrem validações, cadastros, conflitos, baixa, fidelidade,
 reabertura dos arquivos, corrupção e falhas de escrita.
 
-Consulte o [planejamento do projeto](docs/PLANEJAMENTO.md). As datas históricas
+Consulte o [planejamento do projeto](docs/PLANEJAMENTO.md), as
+[instruções para testar](docs/TESTES.md) e os
+[resultados obtidos](docs/RESULTADOS_TESTES.md). As datas históricas
 solicitadas para os commits representam uma organização retrospectiva das
 etapas acadêmicas.
 
