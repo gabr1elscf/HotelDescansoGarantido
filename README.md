@@ -198,7 +198,9 @@ reabertura dos arquivos, corrupção e falhas de escrita.
 
 Consulte o [planejamento do projeto](docs/PLANEJAMENTO.md), as
 [instruções para testar](docs/TESTES.md) e os
-[resultados obtidos](docs/RESULTADOS_TESTES.md). As datas históricas
+[resultados obtidos](docs/RESULTADOS_TESTES.md). O
+[relatório de entrega](docs/ENTREGA.md) reúne a verificação final e o histórico.
+As datas históricas
 solicitadas para os commits representam uma organização retrospectiva das
 etapas acadêmicas.
 
